@@ -55,7 +55,7 @@
 <br/><br/>
 
 <!-- 💌 JOIN THE SQUAD -->
-<img src="./connect.svg?v=1" alt="Let's connect" width="100%"/>
+<img src="./connect.svg?v=2" alt="Let's connect" width="100%"/>
 
 <a href="https://github.com/princekumar-git10"><img src="https://img.shields.io/badge/GitHub-ff7a1a?style=for-the-badge&logo=github&logoColor=0b0d13" alt="GitHub"/></a>
 <a href="mailto:macuserprince@gmail.com"><img src="https://img.shields.io/badge/Email-e2383f?style=for-the-badge&logo=gmail&logoColor=0b0d13" alt="Email"/></a>
