@@ -15,7 +15,7 @@
 <br/><br/>
 
 <!-- 🔦 JUTSU ARSENAL -->
-<img src="./jutsu-stack.svg?v=1" alt="Jutsu arsenal — my tech stack" width="100%"/>
+<img src="./jutsu-stack.svg?v=2" alt="Jutsu arsenal — my tech stack" width="100%"/>
 
 <br/><br/>
 
